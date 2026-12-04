@@ -18,11 +18,8 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Frtvstream.r
 #EXTINF:-1 tvg-id="TVRI.id" tvg-logo="https://thumbor.prod.vidiocdn.com/F6W__Y0wn_7mFW0cOuz7mi7qjWU=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6441/528cc9.png" group-title="Indonesia Channels",TVRI Nasional (HLS - Tanpa DRM)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fott-balancer.tvri.go.id%2Flive%2Feds%2FNasional%2Fhls%2FNasional.m3u8&h=eyJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAifQ%3D%3D
 
-#EXTINF:-1 tvg-id="NusantaraTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/npPL9VlWMJ5owmeupR7ucPjdGl4=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/7432/bfecbc.png" group-title="Indonesia Channels",Nusantara TV (ChannelFeed)
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fnusantaratv.siar.us%2Fnusantaratv%2Flive%2Fplaylist.m3u8
-
-#EXTINF:-1 tvg-id="30" tvg-name="Nusantara TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=8WOXf5tTmIwWgWIOkutR-wyKa5YeFVBxWy40Xy0g6uotBsmfhH7zDcf9qmJeaqN6uhH66fbp_g0pbYdLlw9JQnXOfW0zHALph1t-7pWh6HJ7SKGkYcYPtUzjIwx5QTkLtXvRxmhybMO2p3KkIxEU4iSqW_8mKR4R4dlIw5H3SufVOwrd81gGHwP-LFZ-9BAB63bQDbj83-p4rFbNp4hiWG5i8xQvrJEOBg" group-title="Indonesia Channels",Nusantara TV (2)
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F30.m3u8
+#EXTINF:-1 tvg-id="cnn.indonesia" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Indonesia Channels",CNN Indonesia (ChannelFeed)
+https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Flive.cnnindonesia.com%2Flivecnn%2Fsmil%3Acnntv%2Fchunklist.m3u8&h=eyJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEyMi4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiUmVmZXJlciI6Imh0dHBzOi8vd3d3LmNubmluZG9uZXNpYS5jb20vIn0%3D
 
 #EXTINF:-1 tvg-id="28" tvg-name="BTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=mfHqwfDk5hIx14KpqmNyQjrTFjVz7y_bEyxNI4R4pK7eiwP0CPJ2U1VaBbdjwCzrG0oC8aZnk5KFlOvxJ8jBtpPquHWp48ZWUZUerno0ZYaPs8v-2VwbFzBLi-pgj_BG9J8AOjM-OqM6serXZ94m0b5hfm-Ul5-CV7taGQ680mjeq9aAjs8Kluo3WP6ts5McIEbzPU7KJO2aju1CC65QwDxqqAZ6Abntgg" group-title="Indonesia Channels",BTV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F28.m3u8
@@ -66,9 +63,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2F5bf7b725107
 #EXTINF:-1 tvg-id="i10029" tvg-name="Kilisuci TV" tvg-logo="https://astatv.karaa.web.id/logo/i10029.png" group-title="Indonesia Channels",Kilisuci TV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2F5bf7b725107e5.streamlock.net%2Fkstv%2Fkstv%2Fplaylist.m3u8
 
-#EXTINF:-1 tvg-id="auto.ficom.channel" group-title="Indonesia Channels",Ficom Channel
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10022.m3u8
-
 #EXTINF:-1 tvg-id="i10104" tvg-name="Elshinta TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=VeiLLpu9qhkR4t4ujydlfkjrRqMqInFtJ8sz5h9_zlQQBWc-15YdhyKnTBrF9YwlLlNkLm_eibi-JvhB82ilLEl4NuY_LSI_Bk0UVca-CIXCoIbnlL3pSA" group-title="Indonesia Channels",Elshinta TV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10104.m3u8
 
@@ -86,12 +80,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.kara
 
 #EXTINF:-1 tvg-id="auto.jambi.tv" group-title="Indonesia Channels",Jambi TV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10025.m3u8
-
-#EXTINF:-1 tvg-id="auto.dhoho.tv" group-title="Indonesia Channels",Dhoho TV
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F2648.m3u8
-
-#EXTINF:-1 tvg-id="i10020" tvg-name="Duta TV" tvg-logo="https://astatv.karaa.web.id/logo/i10020.png" group-title="Indonesia Channels",Duta TV
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10020.m3u8
 
 #EXTINF:-1 tvg-id="i10013" tvg-name="Caruban TV" tvg-logo="https://astatv.karaa.web.id/logo/i10013.png" group-title="Indonesia Channels",Caruban TV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10013.m3u8
@@ -114,14 +102,8 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Flive.salamt
 #EXTINF:-1 tvg-id="i10042" tvg-name="Salam TV" tvg-logo="https://astatv.karaa.web.id/logo/i10042.png" group-title="Indonesia Channels",Salam TV (2)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10042.m3u8
 
-#EXTINF:-1 tvg-id="i10032" tvg-name="Madu TV" tvg-logo="https://astatv.karaa.web.id/logo/i10032.png" group-title="Indonesia Channels",Madu TV
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10032.m3u8
-
 #EXTINF:-1 tvg-id="i10021" tvg-name="Efarina TV" tvg-logo="https://astatv.karaa.web.id/logo/i10021.png" group-title="Indonesia Channels",Efarina TV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10021.m3u8
-
-#EXTINF:-1 tvg-id="radar.tasikmalaya.tv" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Local Channels",Radar Tasikmalaya TV
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10039.m3u8
 
 #EXTINF:-1 tvg-id="StaraTV.id@Jakarta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" group-title="Indonesia Channels",Stara TV Jakarta (1080p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fjakarta.staratv.id%2Fhls%2F0%2Fstream.m3u8&h=eyJSZWZlcmVyIjoiaHR0cHM6Ly9qYWthcnRhLnN0YXJhdHYuaWQvIn0%3D
@@ -429,6 +411,9 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.kara
 #EXTINF:-1 tvg-id="302" tvg-name="COM Brasil" tvg-logo="https://astatv.karaa.web.id/api/lg?t=3w5fnZpiq8CHqti8wyt3bLEm0mosZpXFT-zzPxqJfoeHzF0o-cqRYTuqmHTiSu0okar8Z4ZbDig3cw6-goAIBgvU5WEXJUnwn8GUiNSPUoZluzh0AzRh6yTPHUCsRYWI_JQcZg84MisZngSiG90eblNg_QhtBDbVLP-wiRZrioSp91lf0Cn1V6MCfmxoPOVLpU3m50Kfj3R9TwTsaErk44gG3u6XGwH4SQ" group-title="Brazil",COM Brasil
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F302.m3u8
 
+#EXTINF:-1 tvg-id="2874" tvg-name="Premiere Brazil 5" tvg-logo="https://astatv.karaa.web.id/api/lg?t=0vyZS_KFSjqEAXJxpbEQGKJa8TOVDtrZSCguRW4QVuOTnQmvz1qItpGiLLV2oc6myadvDrm3RgO3qp2Dmlt_jNl6zKkOxAC2zO2FoSqjgbBbGCMW-lRKNjmA4ac368KDmwndwBlq8Z_7WPsJvx_0yynCmv-y_Pc25STCnOabq8hlHFd6JhoMjVtGCPzTj_OGRcyVcpk0aRlLb1cqr7n2QqF-HjHdQVHF3w" group-title="Sports",Premiere Brazil 5
+https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fh%2F2874.m3u8
+
 #EXTINF:-1 tvg-id="3288" tvg-name="Telemundo" tvg-logo="https://astatv.karaa.web.id/api/lg?t=34Od7FrXsVXp0VPAJ9ZgJYYGwQSgyQ_Bkw55gHvg5iuNMR3lVOwJ6ywAt9yhLDBBhnWsLb8P6IsjbcF1xOPAdCCaDGc1kLYElplFJk02VdVkQp8ZRqXVgdvTeC4tHV55Fwh8dB5q5UVNpZDrn-5dy0SyknUjfsDgf-vyNf8gUGt88B3LtdMiRD2M8DfND2OeXLz3lhyVy28-cPo__qs9G-EPgprYr9SaFA" group-title="Sports",Telemundo
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F3288.m3u8
 
@@ -551,9 +536,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fparahyangan
 
 #EXTINF:-1 tvg-id="5480" tvg-name="Superyacht TV" tvg-logo="https://astatv.karaa.web.id/logo/5480.png" group-title="Indonesia Channels",Superyacht TV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F5480.m3u8
-
-#EXTINF:-1 tvg-id="i10052" tvg-name="TATV" tvg-logo="https://astatv.karaa.web.id/logo/i10052.png" group-title="Indonesia Channels",TATV
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2Fi10052.m3u8
 
 #EXTINF:-1 tvg-id="TheIndonesiaChannel.id@SD" tvg-logo="https://i.imgur.com/jAAPgpV.png" group-title="Indonesia Channels",The Indonesia Channel (1080p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Frestreamer.indonusa.id%3A8443%2Fd5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
@@ -737,9 +719,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.kara
 
 #EXTINF:-1 tvg-id="7107" tvg-name="AntenaPlay Events" tvg-logo="https://astatv.karaa.web.id/logo/7107.png" group-title="Sports",AntenaPlay Events
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F7107.m3u8
-
-#EXTINF:-1 tvg-id="7108" tvg-name="AntenaSport" tvg-logo="https://astatv.karaa.web.id/logo/7108.png" group-title="Sports",AntenaSport
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F7108.m3u8
 
 #EXTINF:-1 tvg-id="216" tvg-name="Arena Sports 1" tvg-logo="https://astatv.karaa.web.id/api/lg?t=CMEOTFYwwL9E4r3VP82-PEhTfSThIwLEYLBHd4aWFgyvRVgfCIn9ANR0-fedeJd6F6wH0xnFXFINeOI0ZdMFFoA3fBn06rcWQNgj-jAMCyc6NSVb4UHz-ZtxWOKrmXzxosVeCSSrswuvPf_vAr3Vzt-3NqeiSHkt9PV8VYMCXeidduKf3xzwx8MvFRQAotaK7RStY9eAwYa5FwXLmeHybbS5zKfIQ7ie2w" group-title="Sports",Arena Sports 1
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F216.m3u8
@@ -5265,9 +5244,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=http%3A%2F%2F45.166.93.15
 #EXTINF:-1 tvg-id="disney.jr.latin.america.south" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Animation & Anime",Disney Jr. Latin America South (1080p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=http%3A%2F%2F45.185.163.75%3A8000%2Fplay%2Fa016%2Findex.m3u8
 
-#EXTINF:-1 tvg-id="5tv.ar@SD" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="Argentina",5tv (608p)
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2F617c5175c970b.streamlock.net%3A4444%2Ftvcinco%2Flive1%2Fplaylist.m3u8
-
 #EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-logo="https://i.imgur.com/l4TSfDr.png" group-title="Argentina",ABTV Bariloche
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fvideostream.shockmedia.com.ar%2Fhls%2Fabtvbariloche%2Fabtvbariloche.m3u8
 
@@ -5379,9 +5355,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.kara
 #EXTINF:-1 tvg-id="AvatarAlendadeAang.us@BR" tvg-logo="https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png" group-title="Brazil",Avatar: A lenda de Aang
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F5778.m3u8
 
-#EXTINF:-1 tvg-id="AWTV.br@HD" tvg-logo="https://i.imgur.com/2tdMyef.png" group-title="Brazil",AWTV (1080p) [Geo-blocked]
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fawtv.nuvemplay.live%2Fhls%2Fstream.m3u8&h=eyJSZWZlcmVyIjoiaHR0cHM6Ly9hd3R2LmNvbS5iciJ9
-
 #EXTINF:-1 tvg-id="BemMaisTV.br@HD" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="Brazil",Bem Mais TV (1080p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fvideo09.logicahost.com.br%2Fbemmaistv01%2Fbemmaistv01%2Fplaylist.m3u8&h=eyJSZWZlcmVyIjoiaHR0cHM6Ly9iZW1tYWlzdHYuY29tLmJyLyJ9
 
@@ -5402,6 +5375,9 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.kara
 
 #EXTINF:-1 tvg-id="305" tvg-name="Canal Educação" tvg-logo="https://astatv.karaa.web.id/api/lg?t=d1ubwwZBN0uaSOpteLG3ptwdxH9AGDfEzia7d8oIZRJi6JS7GYjuUMAndYCiYY8CdYYYRjxaaPCQ6IEAyDNxIOa7VCMITye-HYJ9dqwgx2xzwTe6_-mICV_JV_859ChB-Q2YpKmSD9RD1NwaZ92DfXevlVMZKF86slGoCM_-oBQlHCH9pDPf-jxPaubYZkPSdyR2qUPnaRITfhDuN0UC_b-p4ZUgeGFOCA" group-title="Brazil",Canal Educação
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F305.m3u8
+
+#EXTINF:-1 tvg-id="306" tvg-name="Canal Gov" tvg-logo="https://astatv.karaa.web.id/api/lg?t=i9WD6_CDzbhS_IybnDT9AngtnauXq4xcCvPAkspT7jvUFPSBNNAoFaGbyey2Ljf5-fxbh_iH2uX9zS8GbK-_akX21wBEhpIQT_5ZDNVTTzElDsqzObzcsKkeMrb15SG-IOwbneEML9ioW5EqXhggI_Fv66pyCuXLTJ5H-fnU6I0Mwcp0hNrHeRQpr7pCpVafvn0jYcMxGbLK-uhY-SYwAXXqdS8doaMbHA" group-title="Brazil",Canal Gov
+https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F306.m3u8
 
 #EXTINF:-1 tvg-id="301" tvg-name="Canal Rural" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Pwhkj4dGYkE9nnVnEOlxXy0z6Jlh8MoFh88fuD2-AVvbGhR0G8iMtni-d10QB_B_pI2b3NQSJKnFP2Y1TYiN9duj-859pYN2gDJIVr3E-oU-TR2SznQE0JY8E2q9QokTx2oxFiya65e5TucpnZn50HBAWQmXaWpjmCHu7V_GkFpR0hAxmD53CN78lE-fS09Ifv2mrBiscUkbVaiq0HPVF9AwpF85gULQjQ" group-title="Brazil",Canal Rural
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F301.m3u8
@@ -5705,9 +5681,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.kara
 
 #EXTINF:-1 tvg-id="331" tvg-name="RecordTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=B5LEtwstNGzMrd0hiVnIinY0XOrJIxkPpGp5m4LnqGfE1axzUpGKy9gy2regVBgMMEDzlAEKkT8SW7VmIh9_Vwo4V1urOBxJiR3sKfSjWGwC4Hoa5RdKDWA3ZlELWUhYx9nHROfKF6KWkw8XCmz3qWW_NNE5CmHF6gZN8BLmaKIIkDY_wkB3Ihze2vkfBXwPTd_o2_f8VIiFr15s6rQkcUHFL5RWU19fXw" group-title="Brazil",RecordTV
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F331.m3u8
-
-#EXTINF:-1 tvg-id="333" tvg-name="Rede Mais" tvg-logo="https://astatv.karaa.web.id/api/lg?t=YeJzvIKWD5XOCBqHsQpg1Vbs1uo2KIJmRD9Wl33bXajZSeYL5IXmMoRhoS69suIAFh2OcOnCeIYQOc6YMb8cy8i7UXDwQgmPrG88TjnKznMiGyJ9iPgFv0jhQX3VX-ojCLe7U5hWiU4nYhyiv197p5sMiK6VcyRcKRjX2O1DaWHnB6qk6-3C5fQWzMl8moa7hD5rIbDR77cDLmK4rIWssgJk48JycaNmig" group-title="Brazil",Rede Mais
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F333.m3u8
 
 #EXTINF:-1 tvg-id="5756" tvg-name="Rookie Blue" tvg-logo="https://astatv.karaa.web.id/api/lg?t=jZD5GbF39zJhHts0DGVh-N-0JSygCXz4tK2F_F0oMUQWOwwuDSEwcuxnpsNoxepwSto27eX1OQ1OH-mPXQjWqgRoOf0rzwb0vtRY1IPQTfiWJxdLpYIOvERdEKnzJm2Ts8lNC1pLyesIr2fhsIA" group-title="Brazil",Rookie Blue
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F5756.m3u8
@@ -6023,6 +5996,9 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fr.eu.cdn-re
 
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="France",Automoto la chaine (720p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fr.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Fautomoto%2Flive.livx%2Fplaylist.m3u8
+
+#EXTINF:-1 tvg-id="BFMAlsace.fr@SD" tvg-logo="https://i.imgur.com/iRsbEpg.png" group-title="France",BFM Alsace (1080p)
+https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fncdn-live-bfm.pfd.sfr.net%2Fshls%2FLIVE%24BFM_ALSACE%2Findex.m3u8%3Fend%3DEND%26start%3DLIVE&h=eyJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKFgxMTsgTGludXggeDg2XzY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA4LjAuMC4wIFNhZmFyaS81MzcuMzYifQ%3D%3D
 
 #EXTINF:-1 tvg-id="6498" tvg-name="Pluto TV Polar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=44tRUelNROyDYGN7QCQmb6F0kHfbprua11hhrU94JpCPAndpiEY50u2Cp2ZCbaPjwpbp_8DThdqfi7DPkCiRtPz7JlgYyN6HU1j-BEdtPi-MlCBN4tLZpCBAXUP24rSPN9OmzrsG-frylyx_fkQ" group-title="France",Pluto TV Polar
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fastatv.karaa.web.id%2Fapi%2Fs%2F6498.m3u8
@@ -6512,6 +6488,9 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fhls.tv.3ang
 #EXTINF:-1 tvg-id="555.ru@SD" tvg-logo="https://i.imgur.com/JQZkxeA.png" group-title="Russia",555 (720p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=http%3A%2F%2Ftrk555.tv%3A8888%2Flive
 
+#EXTINF:-1 tvg-id="6TVGorlovka.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/TV_6_HD_%E2%80%93_logo.png" group-title="Russia",6 TV Gorlovka (720p) [Geo-blocked]
+https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=http%3A%2F%2F91.214.48.158%3A4022%2Fudp%2F224.2.2.4%3A10000
+
 #EXTINF:-1 tvg-id="316Channel.sa@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/3.16%20Channel.jpeg" group-title="Saudi Arabia",3.16 Channel (1080p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2F316hls.wns.live%2Fhls%2Fstream.m3u8
 
@@ -6682,9 +6661,6 @@ https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Flive.artidi
 
 #EXTINF:-1 tvg-id="ASTV.tr@SD" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="Turkey",AS TV (Turkiye) (900p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Flive.artidijitalmedya.com%2Fartidijital_astv%2Fastv%2Fplaylist.m3u8
-
-#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Turkey",ATV (Turkiye) (1080p)
-https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Frnttwmjcin.turknet.ercdn.net%2Flcpmvefbyo%2Fatv%2Fatv_1080p.m3u8
 
 #EXTINF:-1 tvg-id="ATVAlanya.tr@SD" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="Turkey",ATV Alanya (1080p)
 https://dhanytv-proxy.zukron-alviandy.workers.dev/?url=https%3A%2F%2Fcdn-alanyatv.yayin.com.tr%2Falanyatv%2Falanyatv%2Fplaylist.m3u8
