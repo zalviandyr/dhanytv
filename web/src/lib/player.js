@@ -6,8 +6,10 @@
 import { needsProxy, hasProxy, proxify, getProxyBase, isUnproxyable } from './proxy.js';
 
 export class Player {
-  constructor(videoEl, { onState } = {}) {
+  constructor(videoEl, { onState, retryDelay = 1500 } = {}) {
     this.video = videoEl;
+    this.retryDelay = retryDelay;
+    this.state = null;
     this.hls = null;
     this.shaka = null;
     this.onState = onState || (() => {});
@@ -19,7 +21,7 @@ export class Player {
     this._gen = 0;
   }
 
-  _set(state, msg) { this.onState(state, msg); }
+  _set(state, msg) { this.state = state; this.onState(state, msg); }
   _stale(gen) { return gen !== this._gen; }
 
   destroy() {
@@ -44,7 +46,7 @@ export class Player {
     const proxyReady = hasProxy();
     const useProxy = needsProxy(channel) && proxyReady;
 
-    // Channel butuh header tapi belum ada proxy -> beri tahu jelas.
+    // Channel butuh proxy tapi belum ada proxy -> beri tahu jelas.
     if (needsProxy(channel) && !proxyReady) {
       this._set('error', 'Channel ini butuh proxy (header khusus atau HTTP) → aktifkan Stream Proxy di Pengaturan (⚙) untuk memutarnya.');
       return;
@@ -95,9 +97,32 @@ export class Player {
         this.levels = (hls.levels || []).map((l, i) => ({ i, name: l.height ? l.height + 'p' : 'Auto' }));
         this.video.play().catch(() => {});
       });
+      // Gangguan jaringan sesaat (segmen gagal) dicoba ulang diam-diam dulu.
+      // Dulu langsung state 'error': overlay gelap menutupi video walau stream
+      // pulih, dan main.js ikut pindah ke sumber alternatif tanpa perlu.
+      let netRetries = 0;
+      hls.on(window.Hls.Events.FRAG_BUFFERED, () => {
+        if (this._stale(gen) || this.hls !== hls) return;
+        netRetries = 0;
+        if (this.state !== 'playing') this._set('playing');
+      });
       hls.on(window.Hls.Events.ERROR, (_e, data) => {
         if (!data.fatal) return;
-        if (data.type === window.Hls.ErrorTypes.NETWORK_ERROR) { this._set('error', friendlyError(channel, 'jaringan')); try { hls.startLoad(); } catch {} }
+        if (data.type === window.Hls.ErrorTypes.NETWORK_ERROR) {
+          // Manifest gagal = channel memang tidak bisa dimuat (hls.js sudah
+          // mencoba ulang sendiri) -> laporkan supaya fallback bisa jalan.
+          const manifestFail = /^(manifest|levelEmpty)/i.test(String(data.details || ''));
+          if (!manifestFail && netRetries < 2) {
+            netRetries++;
+            this._set('loading', 'Menyambung ulang…');
+            setTimeout(() => {
+              if (this._stale(gen) || this.hls !== hls) return;
+              try { hls.startLoad(); } catch {}
+            }, this.retryDelay * netRetries);
+            return;
+          }
+          this._set('error', friendlyError(channel, 'jaringan'));
+        }
         else if (data.type === window.Hls.ErrorTypes.MEDIA_ERROR) { try { hls.recoverMediaError(); } catch { this._set('error', 'Gagal memuat media.'); } }
         else this._set('error', friendlyError(channel, 'fatal'));
       });
