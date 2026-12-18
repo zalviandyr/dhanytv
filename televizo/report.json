@@ -2,28 +2,28 @@
   "input": "/home/runner/work/dhanytv/dhanytv/dhanytv.m3u",
   "epg_url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
   "versi_aturan": "SPEC.md 28-11-2026 (Televizo 1.9.9.44-d)",
-  "jumlah_masuk": 2598,
+  "jumlah_masuk": 2605,
   "header_masuk": {
     "url-tvg": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
     "x-tvg-url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml"
   },
   "varian_penuh": {
     "file": "/home/runner/work/dhanytv/dhanytv/televizo/dhanytv-televizo.m3u8",
-    "jumlah_keluar": 2539,
+    "jumlah_keluar": 2547,
     "dibuang_drm": 55,
     "dibuang_tanpa_tvg_id": 0,
-    "dibuang_duplikat": 4
+    "dibuang_duplikat": 3
   },
   "varian_indonesia": {
     "file": "/home/runner/work/dhanytv/dhanytv/televizo/dhanytv-televizo-id.m3u8",
-    "jumlah_keluar": 184,
+    "jumlah_keluar": 181,
     "filter_grup": [
       "Indonesia Channels",
       "Local Channels",
       "TVRI"
     ],
     "filter_akhiran_tvg_id": ".id",
-    "jumlah_kandidat_indonesia": 188
+    "jumlah_kandidat_indonesia": 185
   },
   "drm_dibuang": [
     {
@@ -181,9 +181,9 @@
       "alasan": "KODIPROP ber-DRM (ClearKey)"
     },
     {
-      "nama": "Riau TV (1080p) [Not 24/7]",
+      "nama": "Sangaji TV (720p) [Not 24/7]",
       "group": "Local Channels",
-      "tvg_id": "RiauTV.id@SD",
+      "tvg_id": "SangajiTV.id@SD",
       "url": "https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/index.mpd",
       "alasan": "KODIPROP ber-DRM (ClearKey)"
     },
@@ -414,12 +414,6 @@
   ],
   "tanpa_tvg_id_dibuang": [],
   "duplikat_dibuang": [
-    {
-      "nama": "NET TV",
-      "tvg_id": "5486",
-      "url": "https://astatv.karaa.web.id/api/s/5486.m3u8",
-      "alasan": "URL sudah dipakai entri lain"
-    },
     {
       "nama": "Jawa Pos TV",
       "tvg_id": "JawaPosTV.id",
@@ -758,12 +752,22 @@
         "#EXTVLCOPT:http-referrer=https://live.approvaltv.com/",
         "#EXTVLCOPT:http-referer=https://live.approvaltv.com/"
       ]
+    },
+    {
+      "nama": "BBC First Turkiye",
+      "tvg_id": "BBCFirst.uk@Turkiye",
+      "alasan": [
+        "UA diambil dari KODIPROP/EXTHTTP"
+      ],
+      "ditambahkan": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ]
     }
   ],
-  "jumlah_header_ditambal": 24,
+  "jumlah_header_ditambal": 25,
   "epg": {
     "file": "/home/runner/work/dhanytv/dhanytv/epg.xml",
-    "jumlah_channel_epg": 2598,
+    "jumlah_channel_epg": 2605,
     "jumlah_tvg_id_tanpa_epg": 0,
     "tvg_id_tanpa_epg": []
   },
