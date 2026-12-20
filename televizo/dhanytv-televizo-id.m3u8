@@ -87,7 +87,7 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 #EXTINF:-1 tvg-id="SPOTV2.id" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv2.png" group-title="Sports",SPOTV 2 (Vision+)
 https://dsgtq5sngxkde.cloudfront.net/spotv2/1024.m3u8
 
-#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=5gyHKCnWvizDcoeajvAZ9dywJuzmByNdWqwD5fv7vCDYH78LNcyHFPNvkUj2AXbrfVTe5jjj6wR5C_HrLz7p4Nm_eZkKW_Tj9RR3pS3j6B4ApMGfrfGyu46XMeemtcSgC2tSEHgGopIwkWHFiuCFiWOfYQk-4Yxr9c5qWJEK8iZqDVI8hz500SXSyreDrIDmfBDCf2N6egmsUXwn1g_2lLygNW9WpM4dxiDPY9qyPiY" group-title="Indonesia Channels",HBO
+#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=nOASzMWPVPR1a9-GoLnLtu9T8Vi38pyp0l3xjYtX21k5EF7dIzWqHqmkVqzXXyGzSXOJxVmeLTU_AYpPkqhaTR-VqLi5x2yeINplI-fq2qsMnUvEbMg6UsysfOpzmNQyOt3Ed-3Xwegy4K2rYiKKSyzC51sRIp0IBPb9KeJcj-Ru95aSydt1E3ufaM4hD6tRQBcV2uClbJ1Rxn4Qc02pskuRHITVAoB5o1EcXNceQFs" group-title="Indonesia Channels",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://125.227.210.55:1003/VideoInput/play.ts
 
@@ -140,7 +140,7 @@ https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SurauTV.id@SD" tvg-logo="https://i.imgur.com/CKoxcWL.png" group-title="Indonesia Channels",Surau TV (720p)
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
 
-#EXTINF:-1 tvg-id="110" tvg-name="Rodja.tv" tvg-logo="https://astatv.karaa.web.id/api/lg?t=bPDytKaHK6ymlSLQ56LGkNfwVSjwQj83Y9cxmUoLGgyDFD5sCWTTyfgVg53BKe5ptJumT1Rbmvv7S3r-QJPAShu2pFhl0Z6FnOugUDSwJkGNBznMaw9WHgI9SY_FoQwHpPKzoRSyjopbGFs_GB5dFHs-1ii8MWJq8WTAROeKSAyCG_eef8jAitnHnDHfKHB8vRYGprKIhRaEakAHkrwv31aMlJtSu-Wo61RGpkv6HQA" group-title="Indonesia Channels",Rodja.tv
+#EXTINF:-1 tvg-id="110" tvg-name="Rodja.tv" tvg-logo="https://astatv.karaa.web.id/api/lg?t=UqMappgNnyADDJCKHjfB2J9B7bIJTZI4EVUYutzeloXsjRyC0oCmbq0phLRkXX3w8jbsanEDNYV_kc9Kle21aPqaRmIEROVTWjSiuhO58ORsxCNLEKdfR2qy-sYtfbSlxTptz6bLaY_5DU_qvVmp1nENtOEs8U5J2fCo4g-gAFYOT2TVNJmilTpHLdZ53Vg4GlTYJkVtbKApp1bRB4SM__j69EL0pk7af3AqGXBEDAg" group-title="Indonesia Channels",Rodja.tv
 https://rodjatv.com/rodjatv/live.m3u8
 
 #EXTINF:-1 tvg-id="AhsanTV.id@SD" tvg-logo="https://i.imgur.com/dZdUbYd.png" group-title="Indonesia Channels",Ahsan TV
@@ -157,6 +157,9 @@ https://astatv.karaa.web.id/api/s/i10022.m3u8
 
 #EXTINF:-1 tvg-id="auto.banjar.tv" group-title="Indonesia Channels" tvg-logo="",Banjar TV
 https://astatv.karaa.web.id/api/s/i10007.m3u8
+
+#EXTINF:-1 tvg-id="auto.banten.tv" group-title="Indonesia Channels" tvg-logo="",Banten TV
+https://astatv.karaa.web.id/api/s/i10008.m3u8
 
 #EXTINF:-1 tvg-id="auto.jambi.tv" group-title="Indonesia Channels" tvg-logo="",Jambi TV
 https://astatv.karaa.web.id/api/s/i10025.m3u8
@@ -216,7 +219,7 @@ https://dsgtq5sngxkde.cloudfront.net/cna/512.m3u8
 #EXTINF:-1 tvg-id="Euronews.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/EuroNews.svg/2560px-EuroNews.svg.png" group-title="News",Euronews (Vision+)
 https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 
-#EXTINF:-1 tvg-id="auto.cnbc" tvg-name="CNBC" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Afb3RAqj4mBqPmQ5D_8JUQLIiV-B8cj5rs_nLgogOzOStwq_HFauSHaVLaDlMG6xJ7Hg2f2JU8pCE0RrTZW3DEoWYozRZXejlc8OsVvLkhniVGHF_QvqT1Mz4PCcMqm-_TaoWUgUo1_e8RHz_0--ft3Vt2_MRl6NMQH7aaQoIbPvN5ugArJ-8O7qC24BBYvKlbbIXoc6jGrKLEMtA8yRmkV1vuJzwlm3O1l0r6ddO3w" group-title="Indonesia Channels",CNBC
+#EXTINF:-1 tvg-id="auto.cnbc" tvg-name="CNBC" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Tmw4x-4Hgmj2CJ7-IrB8nKlBk4GFhRnhaTomrV6KprT2YpIXTqzZKLm5XV8Uj7jFGAxyoGvsEOTv2yUbNlsMYlojkEIFggYBSOSMtlRGwTmvF2_3IovOILfoQNk8k1OeUrwQt6wmsf4v7mYss9GMvQhrVK81n7k309XaaNNlVqcNeyVk0AaXR2Vz52RZIou8_H_WcvCc1nrI8-_t-yMZ1rbALLa4DYiHAH785zRxc5k" group-title="Indonesia Channels",CNBC
 https://astatv.karaa.web.id/api/s/27.m3u8
 
 #EXTINF:-1 tvg-id="FOXNews.id" tvg-logo="https://www.visionplus.id/images/repository/721/627721-SQUARE-l.jpg" group-title="News",FOX News (Vision+)
@@ -224,9 +227,6 @@ https://dsgtq5sngxkde.cloudfront.net/foxnews/512.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversal.id" tvg-logo="https://i.imgur.com/484iq4l.jpeg" group-title="Premium Movies",STUDIO UNIVERSAL (Vision+)
 https://dsgtq5sngxkde.cloudfront.net/universal/1024.m3u8
-
-#EXTINF:-1 tvg-id="ROCKAction.id" tvg-logo="https://i.imgur.com/l6lmlqG.png" group-title="Entertainment",Rock Action (Vision+)
-https://dsgtq5sngxkde.cloudfront.net/rockaction/1024.m3u8
 
 #EXTINF:-1 tvg-id="CBeebies.id" tvg-logo="https://ichef.bbci.co.uk/images/ic/1920xn/p0fpxchz.png" group-title="Kids",Cbeebies (Vision+)
 https://dsgtq5sngxkde.cloudfront.net/cbeebies/512.m3u8
@@ -276,10 +276,10 @@ https://astatv.karaa.web.id/api/s/5476.m3u8
 #EXTINF:-1 tvg-id="i10003" tvg-name="Al Wafa Tarim" tvg-logo="https://astatv.karaa.web.id/logo/i10003.png" group-title="Indonesia Channels",Al Wafa Tarim
 https://astatv.karaa.web.id/api/s/i10003.m3u8
 
-#EXTINF:-1 tvg-id="77" tvg-name="ALJAZEERA" tvg-logo="https://astatv.karaa.web.id/api/lg?t=IMe2Yo6JXgToDU-XYt1Jlz2GpXXO3udhY9lkFa4rLI4RT8Bqw6h3z9EWi1yaKmeYk4o41aYfGY5-p_R2Fuab6FHtwio1JoLcvJFfBcDXfRcGYz5W5fdVCNyuQxnhkbdYwBCW2Qq9WKkJ8XmnvEOBIg0wjeS6KMbRp8GNLwztoYYI-rrXP28PWCo_vWBg-YTfB-NKymQcbK2in0zW9u-bUb2TpuOP095zp42AVwIGqiU" group-title="Indonesia Channels",ALJAZEERA
+#EXTINF:-1 tvg-id="77" tvg-name="ALJAZEERA" tvg-logo="https://astatv.karaa.web.id/api/lg?t=YhoQeeruc_mZjBSmwFi5h2qw3-8T0gtjuD_8GZD6FqqrFGJTLO0HDvaUZdByFx-uOnxgjaWsoKXBXbSkuRKn3esTlxizjutrcerkQEmMqABaT7uQKRVDz1NA_H5orFVT81mTSB3nK6CaPS90Lb9ZvfqGO61MW1Bsj0-kU9e_22ZA-riJLcMBKxkxqAS3lAuy-3t2iK79RyytpmL3tQJNpMLTfwyLh5vbLXCOjUeE2NY" group-title="Indonesia Channels",ALJAZEERA
 https://astatv.karaa.web.id/api/s/77.m3u8
 
-#EXTINF:-1 tvg-id="2667" tvg-name="Animal Planet" tvg-logo="https://astatv.karaa.web.id/api/lg?t=owE_PR1p3Ea75t0bSLQb6Gn1MyFrkRzFsDipTBQA3YPV--Wd8HjAOXZpln4D-FI-VOTecVgJztVsU0zvIyhU2yg6x_JMLYm4LdnoxeiJgXhftktnKZGtGS-kLkx4aCmVQdV2lDbnWjPyRgNtGXhNZ1r91fQoosJfyEO-JxqUG9wwsH-u0cmexwebEOw51vJipAo90Mo4fwKLm7moVXHWqkkHPLogl85mhR8x-0vbUqM" group-title="Indonesia Channels",Animal Planet
+#EXTINF:-1 tvg-id="2667" tvg-name="Animal Planet" tvg-logo="https://astatv.karaa.web.id/api/lg?t=H2RhF3N3l-m7YcTqUIj49J8UjSOQz-mlEgzVeOvCfJHmGJ2z1bQmSotZ0_LqEh15oJmQnkedOrd2FJX7f_WNjGtS8chVW1gfJ--WFvl2KTBnNj-efiRs33eTcr8Co-UP64sGKOYbSbKOMdE1KYrCigRmfIe4x-AZs6Jt07V5vOEgwP8n00-hX9dssbqCZtrZsHxt9gs5dKPFo41_yc7Xf97iMCvJJEL0KHmrN3EeFTI" group-title="Indonesia Channels",Animal Planet
 https://astatv.karaa.web.id/api/s/2667.m3u8
 
 #EXTINF:-1 tvg-id="AshiilTV.id@SD" tvg-logo="https://i.imgur.com/bTktkcr.png" group-title="Indonesia Channels",Ashiil TV (480p)
@@ -306,10 +306,13 @@ http://cdn.nng.cloudns.us/live/m3u8/id/6183ec225226ccf.m3u8
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8
 
+#EXTINF:-1 tvg-id="auto.bungo.tv" group-title="Indonesia Channels" tvg-logo="",Bungo TV
+https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="5477" tvg-name="Cooking TV" tvg-logo="https://astatv.karaa.web.id/logo/5477.png" group-title="Indonesia Channels",Cooking TV
 https://astatv.karaa.web.id/api/s/5477.m3u8
 
-#EXTINF:-1 tvg-id="i10102" tvg-name="Crema TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=G42XkcORTw05atmMoPqbIe9OLOIZsR7VzzCU-KDMROaRKD6x6re0D7zlyL0iAFV-7GXGoSePKWoiuG8ph501tprwh9qkR8XhD9sDy8mWamGOQP0cqIEDC7ImanY3734" group-title="Indonesia Channels",Crema TV
+#EXTINF:-1 tvg-id="i10102" tvg-name="Crema TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=AXotUBb_qlgh7eSp9CTozakX_PzMh7cO5ZRO5mk2Tpn59nDyXkc7OXq227D2CdPrrwFoGhz3EEID32IC3W0WwcZmE579doxAzsVO99Jd2q_rmKLc5upbpOZokXCnBWk" group-title="Indonesia Channels",Crema TV
 https://astatv.karaa.web.id/api/s/i10102.m3u8
 
 #EXTINF:-1 tvg-id="DAAITV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/0r_rhIVANc6dsGvQ76616ZSqF04=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6482/e83fcf.png" group-title="Indonesia Channels",DAAI TV HD
@@ -318,7 +321,7 @@ https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="5481" tvg-name="DENS Show Bizz" tvg-logo="https://astatv.karaa.web.id/logo/5481.png" group-title="Indonesia Channels",DENS Show Bizz
 https://astatv.karaa.web.id/api/s/5481.m3u8
 
-#EXTINF:-1 tvg-id="i10103" tvg-name="DIM TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=o8PnAHIrJ-qrkW7MOFyhDU5QWu50iDHisi-33RsmwgSA5k8llSqQDxCOeHNTpzQTBiIXo_5YscaKbR8gv9a9RtmnsP3R2KxQRbN1USE--IKAr77V-gs" group-title="Indonesia Channels",DIM TV
+#EXTINF:-1 tvg-id="i10103" tvg-name="DIM TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=FpHrWr3jnY6-IbXc9RKvQ9Aa2B59LsgHwzWEV3wyYL2i_feMcnVLO-ggKKxA2LZrFpeDBWm-TLA5K0TQvoUMkLjLYr_Ok_lKJZxkbJ2LjHBopAPIvnY" group-title="Indonesia Channels",DIM TV
 https://astatv.karaa.web.id/api/s/i10103.m3u8
 
 #EXTINF:-1 tvg-id="DMITV.id@SD" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png" group-title="Indonesia Channels",DMI TV (576i)
@@ -360,7 +363,7 @@ https://astatv.karaa.web.id/api/s/5485.m3u8
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
 
-#EXTINF:-1 tvg-id="1082" tvg-name="Love Nature V+" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Sj4GLbjrEfr39DMcHvTo1dknqLg--rEXTsgn_ze7e9rFEEEoBzlhlzwEhWcfZ3Z9cEEjoLbQteSAGN2IkBWEd1tAOWt7Kt_mZEsovEC46fgwZ9DTkobxWGy80POEALwP6Qs0a6X86P5w835u18ieAEJDb4asFhF8qkQ1rXLq_TPGKjafNMl1r-IKNlFtElPwrlcswQApk_sTNm_x0Ie3LeLk18-BDvXXNngAiEIvMqk" group-title="Indonesia Channels",Love Nature V+
+#EXTINF:-1 tvg-id="1082" tvg-name="Love Nature V+" tvg-logo="https://astatv.karaa.web.id/api/lg?t=TnrmwBsIvKkLp5A_dmPhXe2jthXcuN8lU8i7SsK0tznn3rBSXwPCk1ICA69NlprzDeXFG-EBXGTMUoNv6vHawgW-1aYGamf6hN1DsD8eb6MHlZzVtJewYH98rULACYwblAjcKUgdyrP0CB9HV8w_J34YgroHyyJGyEkLJ-_CFXBwIo6xZ0MPcLWgCrTAFDMYHaPtDuKYIf1EgYC1uOVAqslDI4gpZ3SJJixcGgX7cO8" group-title="Indonesia Channels",Love Nature V+
 https://astatv.karaa.web.id/api/s/1082.m3u8
 
 #EXTINF:-1 tvg-id="MagnaChannel.id" group-title="Indonesia Channels" tvg-logo="",MAGNA Channel (Flashcon)
@@ -388,7 +391,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="725" tvg-name="MNC Entertainment" tvg-logo="https://astatv.karaa.web.id/api/lg?t=CSyD8VP6QJfpvDS17of4ONlUR8bNjbPgpcYvYsubxWhzt1_RdT4vHOaWMeYPPPcfS6KYHX2Ozd1hTcDMRZU8d5zUKcotg-2qQw8YHC9BdiArGzQ_SZH0i6e02qZS9UNwwSA39dtgQ4bcUiNQjaG3w1MVKFBcH__Mp9zpZkDhtz0DSr8nWUCgDRU__13kp9E0hncYQMpjltqHtXh_6Nq1nAMjCECkfaPbmKnpjtd7oZU" group-title="Indonesia Channels",MNC Entertainment
+#EXTINF:-1 tvg-id="725" tvg-name="MNC Entertainment" tvg-logo="https://astatv.karaa.web.id/api/lg?t=_XaFzWFk4OwAChhy-Bu2S3XUS3VVokZSbeu5PFaPLCwYouHw6XjEUI3R-B6LGJ0PiB-pVGQVdEHtJfSAuhqzCk5_49KD1mLv84Iw9Td7zDoPA-n3N0Gv1Et0xNn8k9wWL4kpHNLY5-29skdHl5p8gO3tCCjzYj2wF1OtHm2bN7BANC-dDD4OjQM4NIvTyVoTk3oVOr-Q2mYahFJibOJuaI7X0zMTKKStEv9Bsxi6kDQ" group-title="Indonesia Channels",MNC Entertainment
 https://astatv.karaa.web.id/api/s/725.m3u8
 
 #EXTINF:-1 tvg-id="MNCTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/H-nyot3OCOIHY7qtKmguKyIUeBw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/870/ca65b5.png" group-title="Indonesia Channels",MNC TV (RCTI+)
@@ -397,7 +400,7 @@ https://astatv.karaa.web.id/api/s/9.m3u8
 #EXTINF:-1 tvg-id="i10035" tvg-name="MQTV" tvg-logo="https://astatv.karaa.web.id/logo/i10035.png" group-title="Indonesia Channels",MQTV
 https://astatv.karaa.web.id/api/s/i10035.m3u8
 
-#EXTINF:-1 tvg-id="724" tvg-name="Music TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=DMGFknJk9F4APIrgOP9mZ_v2s0MiqFdbfiA6okqN1vhNBimgSaNZh7m1Z_XESsrYBoU2E82hHrFxZNOihs04UYmT11utWiSRH7tXnWT_bAZy8ds_b1O1lSiEB7dXLbXp5GBKOAJh05_nuMcmESupdL7V6GQSb6HyVLRAYp1iZt8u3rS0Wsi4353OqYhx0DW6WNpR60Vr4n9ENyhQ3f1h4PluHz3xWZ2ZRGllkImGsic" group-title="Indonesia Channels",Music TV
+#EXTINF:-1 tvg-id="724" tvg-name="Music TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=4lm7pgMFJhDFXJZ6o5qikuQa-xefjtwaol3FkQ-gfeE2RJZosZo-plWPjsFfxuxDZO_6S1kkBo9mOMNdlJx2m_KEaIlMJk8alTJTTBu3EBZ5_acYmXnf6yVroc1TZ4yFm151wEEO2Jj8MTUE1LF7bnIzzf7DhYaVBx45j_spaksHBME5hbqvBTZlCpWCvwU5wVzN27dL9lXrkrtyx4PY9o5XxF3KnU6zb5mBZmcZOyE" group-title="Indonesia Channels",Music TV
 https://astatv.karaa.web.id/api/s/724.m3u8
 
 #EXTINF:-1 tvg-id="auto.nusantara.tv" tvg-logo="https://thumbor.prod.vidiocdn.com/npPL9VlWMJ5owmeupR7ucPjdGl4=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/7432/bfecbc.png" group-title="Indonesia Channels",Nusantara TV (DensTV)
@@ -426,6 +429,12 @@ https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 
 #EXTINF:-1 tvg-id="SindoNewsTV.id" tvg-logo="https://nabelsakha.com/wp-content/uploads/2023/10/Sindonews.png" group-title="Indonesia Channels",SindoNews (Vision+)
 https://dsgtq5sngxkde.cloudfront.net/sindonews/512.m3u8
+
+#EXTINF:-1 tvg-id="SMTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" group-title="Indonesia Channels",SMTV (720p)
+https://e.siar.us/live/smtv.m3u8
+
+#EXTINF:-1 tvg-id="i10047" tvg-name="SMTV" tvg-logo="https://astatv.karaa.web.id/logo/i10047.png" group-title="Indonesia Channels",SMTV (2)
+https://astatv.karaa.web.id/api/s/i10047.m3u8
 
 #EXTINF:-1 tvg-id="i10049" tvg-name="Stara TV" tvg-logo="https://astatv.karaa.web.id/logo/i10049.png" group-title="Indonesia Channels",Stara TV
 https://astatv.karaa.web.id/api/s/i10049.m3u8
@@ -492,105 +501,105 @@ https://flv.intechmedia.net/live/ch107.m3u8
 #EXTINF:-1 tvg-id="i10059" tvg-name="YOY International" tvg-logo="https://astatv.karaa.web.id/logo/i10059.png" group-title="Indonesia Channels",YOY International
 https://astatv.karaa.web.id/api/s/i10059.m3u8
 
-#EXTINF:-1 tvg-id="2669" tvg-name="Jowo Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=59HG0WRb7JAj1ommnRq71RcSFQcSCdTeZRRpO4_4okhh8dJB2tMRXz751l6UVZpVEUZOz4KdcORsdg__aa5AqjgX7U-9VpfMadNMHDVp-pMUy9_tZHeKz3DUUfeoWkD852xb6TIsnTVvuuUNiZnew3FNdfYt3djooVnpJGtTsbK_QR_fla8VFFi84v3Tbp6gD5j3nrQbtqHBID1hPH_Xieggy3Di4TKXevV2MwyGEgs" group-title="Local Channels",Jowo Channel
+#EXTINF:-1 tvg-id="2669" tvg-name="Jowo Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Y9P3yltIgUQ2rOsxINtvT3BGCFDLUTLKhO7_3tZxo52Lv1nQdrGUg4NRK91-Kxex8eCaBTbEQrF3joHXRFhhsQyMAtbNaP1nTDoY2e4XHzeCFJJzZ0NE2Jk8YJMzf_ZRvZJ6-78L-HQqQOmQK0En4h7D2w0ZmvZws6xAINdSGXF0GWMS4tHCWKK-SL1epKbPmai7bKcCXE-HiP5WJ2303l1irWbLioDfsB02du7VY5E" group-title="Local Channels",Jowo Channel
 https://astatv.karaa.web.id/api/s/2669.m3u8
 
-#EXTINF:-1 tvg-id="2642" tvg-name="Kilisuci TV Kediri" tvg-logo="https://astatv.karaa.web.id/api/lg?t=YyYb-Nk99UZsjj9qEMV-6mHqi6hAkvr72a7GFvruhrGTU4BiZ848z7iEfO1rSdv0NE4_vaLcGPrkvvPj-yaeR5pmhFU1_b8hamII9huYCE99aohNoL4vJMfKVR94LTovpu3D2FKJakECQpgt4VUXqVT_dDPTsXmh8I4y-6cP69Erf7CH-XdUnT9sU9LzEdI5GRlPceybfE_fDgegqAsNvg_LBFKvtx1jFTHhiF79viM" group-title="Local Channels",Kilisuci TV Kediri
+#EXTINF:-1 tvg-id="2642" tvg-name="Kilisuci TV Kediri" tvg-logo="https://astatv.karaa.web.id/api/lg?t=f9XDonSbHTsagJJhWY7vVMrRjLRacSPvDxwp70m9Km33YtpOC2fvqm1Gjy-W3qDvShkyowZHmH6liBnfTavKChK-y1VmupBoTlOAX-9EFS99jAcfZ55kyDayzoj-BJky5_Qiajfjw4MwCI_OGGj5-dNVWMcT6actgyYN5_EtXNBPKnL07pt9iiWkbWfgzVLQ5pnYoYyX-6iiOs3PQEHCd8-yuju4l1CDoTMok3gqmD8" group-title="Local Channels",Kilisuci TV Kediri
 https://astatv.karaa.web.id/api/s/2642.m3u8
 
-#EXTINF:-1 tvg-id="5470" tvg-name="Stara TV Bandung" tvg-logo="https://astatv.karaa.web.id/api/lg?t=vJpY8GGSjwXXeodrw0byesrMSbpMUUGg2NwRlBcgT9IbjRSTHU66PsJIY6C2zCxc_ifNcEOdHSX7Wb0ashLB9wf8VgpaSudO-ictr2l2RfkxmTngYuJ1Z1MlvWYd9cREOEQDpULMuCqAFA1qGYutPzCPZOlM77axrXwjrjrmNMzsrCZohmSsoiGupP38Tj_WCQ8WSbCUxYIgFtv11j6nu5xEVlCyfU86xJ8yo97rN4A" group-title="Local Channels",Stara TV Bandung
+#EXTINF:-1 tvg-id="5470" tvg-name="Stara TV Bandung" tvg-logo="https://astatv.karaa.web.id/api/lg?t=ZcWAvLx90rhuutOyo0CuboSDfRyrHbS7tcpKVGLBDsQEhs7sZzaxnv5ZvRJBHpi1CoRJuvalVCHORHkzWo_UFQQiNOLx-FqDEP3GEz3EAeKtA2Uy5aTIYHhbpJsJG_JNCT_skJaD_vsF-31qm4ahTLsDCDEkpO5Kv7_jjTr9VvhkmPJHM4iVdTUOX8rZ7CPOv0Fr4uTxmKheBysTExR0QzUfaAoIRh-qpMgVj3Ba1u8" group-title="Local Channels",Stara TV Bandung
 https://astatv.karaa.web.id/api/s/5470.m3u8
 
-#EXTINF:-1 tvg-id="5471" tvg-name="Stara TV Banyumas" tvg-logo="https://astatv.karaa.web.id/api/lg?t=0wgBDtob-5YNOTniMgdI5FvInPUO3HOs-Mxg99xvq0BpQbjjTP9kLoyziHqVBUlrWIV0Aey787Urjkgp5ABv_Ov-hqdnbw16ty09oJWFLU3g9UzTFJvXu9Ge663wu8zDOZFEdYs7emfkTd-prbqGRcONN2kN0M9bt4H-fGq3miNdGFoYrcNIGF0N7gN8mDr3Zjw49HEfW5c6EFdYT4NfPJV_FJ7HtmrjjAPOWB6t9ZM" group-title="Local Channels",Stara TV Banyumas
+#EXTINF:-1 tvg-id="5471" tvg-name="Stara TV Banyumas" tvg-logo="https://astatv.karaa.web.id/api/lg?t=jud0h5IEfdhe-c8mUlV69TFrhBbi7rhAsVyNG7JdJhTZjgtuEE1VUGShSnGxswJkYpihOFjNFR9SoHcLyu_9izc3IOMp8eGyb-VRjMFi016j545AlWmCYbCXbUl1s8IT3SmE3lBVJ8mJoUqnTreZx7hfQC6J4PiNxG6arQhBmxcxhjJPOhgR09PYJUvoGKB10zf1yQjZs_NxmG2VQi9DKcOcctg2iU3L2KpjR-FEyRM" group-title="Local Channels",Stara TV Banyumas
 https://astatv.karaa.web.id/api/s/5471.m3u8
 
 #EXTINF:-1 tvg-id="tv.tabalong" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Local Channels",TV Tabalong
 https://astatv.karaa.web.id/api/s/2649.m3u8
 
-#EXTINF:-1 tvg-id="591" tvg-name="TVRI Ambon" tvg-logo="https://astatv.karaa.web.id/api/lg?t=woxd7N1OOyu-YRFxv2HYFEGxW4o5QVFwojjVsj6G4oCmYGk1R54Cf0mwm5R6zv0gNAINFTNFemuMpcIXuuS1Ckt6d9poTv1NSPZIZzNiPkyGrEgdIE_xyLt0FEaZvpQVkshYmHZvs5UuZ2S_iexD_Lviz6UtJLLlfyou5urMdLCMb0ntCtWfhz9OmZP_4v4Tq9tdsKC7-KW2fVTncOLNbvNsJbXqkeYsVdZro5zdV48" group-title="TVRI",TVRI Ambon
+#EXTINF:-1 tvg-id="591" tvg-name="TVRI Ambon" tvg-logo="https://astatv.karaa.web.id/api/lg?t=ou1nshq0EBQvBEJm1-TmxLOpb9dWSmv_DqUfL4gbX-TYlIm7z-5Ft_0EdOO9n024x2y2bHuPsvCLlySlNfo0Jl9FAkw-a7UfS8DKTNXRnUeuCJIOFL-5i-1e3ne4NUvRbDwMn8HBzpFKp2xi-01A06VUnkSzxJHaeLMQe5cJRvfnCuKTfSW6HtPeMLjAWS_Y_M3ibKRMSuvmuK4uOEyPweUC67RTlWvDnOzzetotKJw" group-title="TVRI",TVRI Ambon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8
 
-#EXTINF:-1 tvg-id="593" tvg-name="TVRI Babel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=qIAihBH0IYZGFjseb39NMthEH3HWac2xvEz9M3FUHPGRKYtRtzhYBKKPJ8yUTffiI53QBsl4l_U76WTfpjbwtkVC9yuOUCyEwgTSiV4cvW4rAozYz59_VTdKKlRwVgvXHstusqTHlLGZ-vMpox6aRYPPhk6lM682zEvkf2qo18Cg7QFxmc9xMlc3eIrqdjAlvEJgoNnX4X9bsvXEMiBoPzEOad1pusTp1UweydGWatY" group-title="TVRI",TVRI Babel
+#EXTINF:-1 tvg-id="593" tvg-name="TVRI Babel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=C5AQrB_CNFAh_CTuVOGxRwrsjAW1ndB4ijV8h-7c7B2iBaJxbh2yQLpTLP_jsKSRyXJkO1XQs8PkmVZ-n4zEuzyBj6YJ3OWHgqGb7al-EL34i3NkM-7fXwgcyH2x6qcBlr7meCA1-RAjCE3_eZn-NuO-EyCaFyyh5vRz90xv5e_I769Nzd1KRMzkskGWWzoqg1416Nr-G9itSBia68IQIFO6ejzGsapZ7LQcRqzxv0Q" group-title="TVRI",TVRI Babel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8
 
-#EXTINF:-1 tvg-id="589" tvg-name="TVRI DKI" tvg-logo="https://astatv.karaa.web.id/api/lg?t=fhxP7mGBjjn4-j2Yecew5EEmvtfRzg5fAjvcu8LVscjIAPiVTyU_RHYb0kuuHDoisrAlQmiAReOY3sWULYfOAii5lIrqV6lFJQpWT9Q0emcrQssuKTR8OoK6SRDGw0MnooGKkXy9UWpTqDvqOA9JKuSCK270dIzmXymvHBGLH7A3OkXgLHjcug06gwEdO9oeOP8V42Hhex6O1fGB7-qcjnFh_HwY-aIXjYV8pKsp3XU" group-title="TVRI",TVRI DKI
+#EXTINF:-1 tvg-id="589" tvg-name="TVRI DKI" tvg-logo="https://astatv.karaa.web.id/api/lg?t=T2OYOEBzep8FnZBV-SF_K4HzZbRRI_7xYlND95ZkErYezNqCG7TeVovf-CMdJrdOYVC6350JkEBC6fBQadj7x9otmqiKHDHJ4aJrxjdFfLuxc2uNCpaODWx-Pwk_WQvC8VWNkZYEe9i9KX6nT7973rW5V6WI1rId9zHGsQwRACiAeQw_pNI12ttXynl3-zI2tK2U92HWYKXKIjyNNrMxx6E1kYYQ9yPfqZNYQypeOQs" group-title="TVRI",TVRI DKI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
 
-#EXTINF:-1 tvg-id="596" tvg-name="TVRI Jabar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Aat8L9JQL4WUMRuJ04GKPjc6UR8BCnj6niKlYXmcbvZtxhZKzEyignz9tJxbvArWkxzkUsB_Mu8AHu3KU0Z3p5_MHOJzBrYTkEKA0HCCMj9__3VDpNR0Y8UvWxfoqWOnWLpJfErrq35VKGHpUAErI_6QBwMBA1p0g3wLKOO1k-J845J0neKk6V5pAvX_4GpGsAanxPqSConAteXDwG65UbHql6JTe-wU5f3L6JLdTmg" group-title="TVRI",TVRI Jabar
+#EXTINF:-1 tvg-id="596" tvg-name="TVRI Jabar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=1UygibobZ0ViTVj3NNHYsQCHLPy7E26aSI4OoiizDFUNO2a0SVTRzntf6-a38ivtGKN3LBj7MrI39EgDBuAgyWhvWnI_xUehwPJExgcMr-sCpRwox38cnpIqwM86QUjZJaqmbcCPOZORqkUdDUm07RhZfL3UX0vew3p-eYRZSyEIsSooKSd3QO0FT7TDD_sKpi9G4GWb4SHnvsCjwQXLqgHON3Fn4bt-a7keCb8AdbI" group-title="TVRI",TVRI Jabar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
 
-#EXTINF:-1 tvg-id="598" tvg-name="TVRI Jateng" tvg-logo="https://astatv.karaa.web.id/api/lg?t=dvTLoj6GHUNLtCNi3nfpLsS5yPeqNadcelpL4wL26rR7BqyiDIdF2hoV5w1tS0AY9bZAAJBxIWtREaDGHYQymGhp6F78dObTJ2vZJxvZvVJUwXAtcYseo1MWmCPOfM1BzM20_AFx3QJay8Ht9tuWtS5VF4Xdedouk0GdY4RNiEN3z7pXfIHrVr4XNW-wnW7BZYS4XxjL4sAJgvbZDXKbpUbk_gmkQcDHXMOikZBsLJw" group-title="TVRI",TVRI Jateng
+#EXTINF:-1 tvg-id="598" tvg-name="TVRI Jateng" tvg-logo="https://astatv.karaa.web.id/api/lg?t=bIO2ljacVSe7y_nkBjBNvK66QcFYOQVBjgAUx7Yqm4qaSQZHOwWPy9rLpufn7RFsc25Ehsxb9tA1fky1a-aSvqbGAouH1hDQXtM4AyGkrsPwEgC_fv4VSp2vGy9Ell-0GYyydws4kxAqJ469InSR5QxXQE6yuI_KKnmFAGeULGP4lJA-Tj5uo0xx-kZdiVsVYGulBIGK9Q1LStnL30x0irsMHCr_D9HzKsmUacn4b9U" group-title="TVRI",TVRI Jateng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
 
-#EXTINF:-1 tvg-id="599" tvg-name="TVRI Jatim" tvg-logo="https://astatv.karaa.web.id/api/lg?t=hkdUXdonymOxGoQ356h5t-lcn2oCISz_vBWhN1ECXsFvwbcXvd2wQVIi_bVC3EAZXpdHIxRU2ghTu0PUejgE0D2Aq3NqVyvKBx1r5tfLGzDHuK5wh0w-mldYAVrjpy4frZgI7rnziIzxy5WFfwiG8obtAMdjUh8SAqmYMxUJsfCCYKlDNCTPLN98JXykFwHIPR5Q71wKF1Q2ViTFeQ1V3xeaoIoLImz7ERuCKyuTlxA" group-title="TVRI",TVRI Jatim
+#EXTINF:-1 tvg-id="599" tvg-name="TVRI Jatim" tvg-logo="https://astatv.karaa.web.id/api/lg?t=e8OrusrTRyNW9_W10lqRf-CzP2p5EiU7AwMdaBY4O-BhiL2qFLA5C4C5c9avb2_QaPUbrI9vj9sNh7-MqKN_E3iw37_yhg_UNG41IHyePtCIuqVpHhXUielyt_0MoW7C-qenJqGYHvAyeYSwX_Rw8CEF-FjWPvCmuYs62tt9oWXElNX4s3zxn8WMw8b67fCpcvEKa4XOuX3N4uRNH6vPGDepnkgoIVKMqASbBDA43D0" group-title="TVRI",TVRI Jatim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8
 
-#EXTINF:-1 tvg-id="617" tvg-name="TVRI Jogja" tvg-logo="https://astatv.karaa.web.id/api/lg?t=rCV3-IywWXsZMKljQlnUQ3tNEkSETTEDcoTF75ocNgGDBy41XtU3FNML5f_inRFgEXoDXlXxY__EooNSIu9UxjMvD63dQjRPylHBM6hEQbfYjCJhvwi7aN45Mu7tLv6pRSy9Ui6dBsf3kZiGq3XDzlu-xyWtjBWmO-gWgMFv9oSnJPmRRPn1Xbyf6Ya7W132HywOFOL5TObdLppTAqwunSSNU30JFF0iNsTVlf7ta7M" group-title="TVRI",TVRI Jogja
+#EXTINF:-1 tvg-id="617" tvg-name="TVRI Jogja" tvg-logo="https://astatv.karaa.web.id/api/lg?t=IF13Iea6kbWr_pAEgZ-RSiPFfQbPIeZa5twigcx3-A-jAGmpJrVoGgDp0vGqcOC4syHig-DEYhH3AOja4-CIAbmNBU9kKc4iFsTlUPmrBUMi_hiQvXLzK0uUUi5FP2eH-GzNwhsgGas3dyzs_cGoYGr0mui9HPy-u8g4qkFrAEVg1dJJfU5tKKVhVCe7y54nudk_4wrpDbCdxce6APtyZk-ICQlnu0_bn3LSPF4xhFo" group-title="TVRI",TVRI Jogja
 https://astatv.karaa.web.id/api/s/617.m3u8
 
-#EXTINF:-1 tvg-id="600" tvg-name="TVRI Kalbar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=kDo0jOPpWhi0KbqpVXNL0NFtl6QbH56fz9WLL4pO_RFzZ7RRjFkXb1uPqMqy2EVOiM-VVMLHelE2X6FxQKa8K9BSUz_TziFTD9iPdv77GBzVRaS3rmV08RjDEXLZXEQsTphKwAvWksv1ATSWMH8u-4EGWRirCr1KJbCL0HJwCOM3nH2WaeR4hhlDVD_96L8YCUu4M9DBVobmNtLyT_gVKI18UeZJWlbeDAnjD791i6c" group-title="TVRI",TVRI Kalbar
+#EXTINF:-1 tvg-id="600" tvg-name="TVRI Kalbar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=4rmpxvVziIil_-FVgetTqbBHieT6xDXzBYYZGLovPUjMsuXMWafPvOyn5UZ22UkXr59TyP9KhYY_gKlmGap3gtTRO0uPTBILI06My56U0Ej8BadUKw1e5u1eOGjb2TNhAjZyY1wQOUlPsPbUUUBp5f93_4hLLh4Y9wLX-f7b0hEL2yRVtmeZyUHbIOva33mtucxfaPZsiorKaolznSRr3CcXLQPDfspxAq8ebOayqOk" group-title="TVRI",TVRI Kalbar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8
 
-#EXTINF:-1 tvg-id="601" tvg-name="TVRI Kalsel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=BgbdIR6YsF0vEv4CxOpcSkz4do6Ex8g4xNRZ5nHlDFRUA94qa4514SBUezZQLNWNLzhbQfdtpD8FLNJLAZoybaJmrTxSvcAlIwS6uOEoHFD5nGb2PeCgxwlFYBQndVY4koX50O8U9c5zSGNogQHtro3Xs7-cbrH01cNHVSlh7OUjj5EMF818lyVjUWqRHcZ_WYB3hS96y7ISTUJGEiqiMA0JDiVkSB27jpFHBl3Asb4" group-title="TVRI",TVRI Kalsel
+#EXTINF:-1 tvg-id="601" tvg-name="TVRI Kalsel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Tqz3f6ZgNi0Ml2k6Q4IWs3zf5EEchn-v4hsS_b8aAPpuAJWD3xlU1FA8MsagdqAi9kmr0RYBj3zvsMvLlt2UJedMaFThGAG740MgkoV8BohGSvOsLZ0hsit87cdblcT7IDlUj_CtdgoJZZqqsJx7EzDmAg18N_yxTxh_UsGUfTUdzKg2aQlpu8v_3vNaMe0j6tECVl9XObd5MzKbz8kvwvBInM0uCXNt5kzRUMs6VQQ" group-title="TVRI",TVRI Kalsel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8
 
-#EXTINF:-1 tvg-id="602" tvg-name="TVRI Kalteng" tvg-logo="https://astatv.karaa.web.id/api/lg?t=nyETOK9RffPMVjnTcLenqDj4Sqq2xLAkHJ2JZPKJMVLgItCcBawnEb2qThAbuqne0rddWx3lNwimlRevtiVvVY8dRdv4hnVQrTElNIQ6FobWGZm_du5nAlCAcrod4Op8DgzgzQSPgWb4wlSvgOLw_BXowGkKCVE3ByG98Vu_0uADXiEyrPsvnnpsErAhyhx2zhuFwrgj7OTCdQCQBzArFAM6PRu2X4RKHW-InRS1Vnk" group-title="TVRI",TVRI Kalteng
+#EXTINF:-1 tvg-id="602" tvg-name="TVRI Kalteng" tvg-logo="https://astatv.karaa.web.id/api/lg?t=FTf1BpJoBZoCHu5sTqxTxwFeusOER8FGheiDgo4IyqXdWaxDwvQf-xsnTW6bxDON5uBgk9vGjjhupryeHhmAs3m4nICyt_QFXEAoVoUhaXsd56WzI20xXBXsKQW26luE-5mP_r55q8b74SZXKIWv3Z3OaFDQjf964icuQAdvIxGCWqC5HvqqZHgd8o6f0GLDfYacvlf04G-PhujW76nTeDF-3iyXn0Mxmnld2hJgtjc" group-title="TVRI",TVRI Kalteng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8
 
-#EXTINF:-1 tvg-id="603" tvg-name="TVRI Kaltim" tvg-logo="https://astatv.karaa.web.id/api/lg?t=2rgB6OBMGm5ZTb6wg1xjtvqWuO1kqylipMoK2H29a6-m8tNTOhAOnYNx4VHAmXfr5YszWE44Ps9QUnhR0L2-2ROc0vXstQU_ZeGZE-dZkTErmFNJ55Cs7oo6vXeagn5LNQFBrgM4yDN5AA18wGqnfG2JO-IjDESEGqSG5g5USh1Q_o0QC7TW4QLe0G-s4Q2NCTxKVFAkyDignS4kBoNAq7xm2tWr-gFjibaPY8RaDYo" group-title="TVRI",TVRI Kaltim
+#EXTINF:-1 tvg-id="603" tvg-name="TVRI Kaltim" tvg-logo="https://astatv.karaa.web.id/api/lg?t=cIZ_aMj5XI2Da9C92Pvb9NYaJ5VwTuKpTKvBSE4L9-Q1hXGOh1S8yq0uGxGpOXHBM05BLZrpCYRgQeMiS5HUxrz-hRUF0Cy7-GiaIuMbHByCJPaBRCmwO0tPGDzABbPaGbVo5UL_h90mzSSo2nF8C3qLMyz829zaHPTWntYtTFLWR6GRT2US4YMh5kgMQjqBRldD7c3m1q6D-JrOMnNFteU-3NM1rXut7d9SDPxbmDs" group-title="TVRI",TVRI Kaltim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8
 
-#EXTINF:-1 tvg-id="606" tvg-name="TVRI NTB" tvg-logo="https://astatv.karaa.web.id/api/lg?t=V3-g9iOOlzfQIBWDfQJILdecVJeUO_AOurRu6LZ0MkPar_GiB6O9jFoQsunEAaVdl7lBYb3mjNKybWWWXNgoNtfKtaVSvrjhOJOsksH6Zdfq6czXNDuCh4fxqmfKleLMdefLKAlY4sWh1gbn-X606bKw88nlthk8DL6qK-krIa_8EV3Lti1x-H1xiDcX_ugJ4PJvyQprKuvIOdO8fgVecJToqrZN4VHCYCsROnWyvmA" group-title="TVRI",TVRI NTB
+#EXTINF:-1 tvg-id="606" tvg-name="TVRI NTB" tvg-logo="https://astatv.karaa.web.id/api/lg?t=uUHEazZ7r92eBm4sBbTai3Rc-_9JD5TcbxWqWl81cPTRaOtdCiZyYe354FN07YSqEBcMGPdVQWpKcyWylBKgy5paTpWcJ-Qvu1_NEDtIP3EWjtNI-hRjQW7a4BHvg18rcZbfFrLEx2X2MQpI6BTQz-mdZM7xCg80Agxfe_rmK4B7eeseLs3TKfVdj3X9W_VKZrPOv4dchXjnon-wTFa1dl2SyQYK1ACjSOiNBN1OlRc" group-title="TVRI",TVRI NTB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
 
-#EXTINF:-1 tvg-id="607" tvg-name="TVRI NTT" tvg-logo="https://astatv.karaa.web.id/api/lg?t=ClHyeSMhoOBjz5HSmXEFzxsjlkQiilgfF2cguDymhySmywxeOcmLubH7yWVaVaDT8bJMKtnMvdQU1OKcAlZh-3d2Y-uMEEceQYLUcU31UMZM1jmk4sruD_lq5XrBJ-ld0A1IJV105AMSp2K1vS9b8TVPMe1tmZIa_U5BXSqZ90KyoLvOUmHJpqP3MvL9T0IFyAsazoqgSVQdDqisWQAwARrYmbc12EE-O9c9kCB4COg" group-title="TVRI",TVRI NTT
+#EXTINF:-1 tvg-id="607" tvg-name="TVRI NTT" tvg-logo="https://astatv.karaa.web.id/api/lg?t=P2QdEgvTaMIPXQ635PBvcYDEOqsMF91VCRlC-aLyWYpbSskuAVvKnRoTvvRcDw8OFlyjCuTzmggXg5PI-WSbxmd1eWvFO_hR-KgzC6mWny4gWcuxgUQN0CSXkm81uyU2UrQ2VPbSNl1a2HCc7GUXu3NMAOU7BfYuYzXfmBJazXCJFgOBgyKQac2wuzFU4kot9iBRsibwQbyruyS5hGApr9cRsbJV4Cu6HYh6iJInBvk" group-title="TVRI",TVRI NTT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
 
-#EXTINF:-1 tvg-id="618" tvg-name="TVRI Papua barat" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Mo9xeDMobQ9zw2MpMwyvdYgHCYbJLN7OA24wUGNpfIhNjUmD1AvrE1gX4S46FnE3yr8ARP-PH0AbWlALSVa4I1SLeNMJbizKmQ2I4qX_yKhJgC1QuoLhil9a6Vd95NLgDcTRhdBRKNxWbgFr2fELYutQKtJ2QHkcYQjZbzLaW8GsIUZg4YIsRuULghvTI3W0hsyoCFaFowK0osJ76JEEQfF0qA0NGqUYGsm5mgb2tqs" group-title="TVRI",TVRI Papua barat
+#EXTINF:-1 tvg-id="618" tvg-name="TVRI Papua barat" tvg-logo="https://astatv.karaa.web.id/api/lg?t=ilDAuYHzlolM0SgSJE-cc8z5JJVFLTDRQbl5ZGVxheTMu6e-uS81UpzcqF34vm4CU3njMYyGMLCfSwZ_NuuFr1Em5J4V2bP0aXsHW3eRHbrec0oMIFUOChm4L_OI6lJXlUSrE3B7aLfiOVh892bYSqhB7GjDbn3LTbNwymHDwiykPx4vgQKMYGxCkxLAaXFzljFvM_S2AhGCn8BUYpnW0iMM9mSznnzMwlJyoxQ9PQA" group-title="TVRI",TVRI Papua barat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
 
-#EXTINF:-1 tvg-id="610" tvg-name="TVRI Sulbar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=hcKcK1tEUlxW11Q_t-dmuN1gbzUXi3jYTAwLfXXtOawyY732vkZWcT9uiR_cakAaBkCcBnHEZEyj0eVQ7hc8v0IKiAPo59HzlAXf7O79kMr_Ei4EFjhmK6vjYoqGjeRhOJbNiAyjtBK-hJ1oHTCBInr3yuxqQaLyS4rYazSEw6iFBaEkAJBCUsBvjCKIAOjquAWZaYUfLizhG93ikyQZpvBGoTJH317RsZT82jQ2wDo" group-title="TVRI",TVRI Sulbar
+#EXTINF:-1 tvg-id="610" tvg-name="TVRI Sulbar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=4GZMnym2QkE5jrpGZEgOk4YnBOF33m1alGujAkyg-92Imge0ve4CuPlvPQe56i0Ls2gYbfeB1fJnSdjIM3emCHJ6yzojxkuPkwQbpTeNDhM3g07ecSlJEKVZAG19an7HItVkA2En_U-sdcOkdsS2CXCStzWQ40KAmKEYqPtnLHJZ3b8irqt_Vvpp-arctQmUyzqnU5ryNvPsurEUOetH3G3ENltj8yFatqNK1UAZST4" group-title="TVRI",TVRI Sulbar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
 
-#EXTINF:-1 tvg-id="588" tvg-name="TVRI Sulsel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=ffOE9B3PPWBnpzesJCEcC_UoGWRDjq0y0KsMoyyYk06bZEheVq-9IPGfXqTtByorNWUIj_TrgFsjASdMsKrQeTUctEFpinDHz1xVKLBXVZACavnIQySwxfO29SjFsihYFJ5r164-9N6prEwJb0DL-vwgeZ5YSnEjK3NGCDBUthdbF6MltrGPirzGhweE_MHzOMU1m4Edx1nJuSOOIUeF77Trt42BPQvXagNOWcgrdZs" group-title="TVRI",TVRI Sulsel
+#EXTINF:-1 tvg-id="588" tvg-name="TVRI Sulsel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=1K4N0fAGfQ-VGOUoEWuQcWq0hmNx5upcKz4QK5dNLzlXDRiETNfiTe9Osl8o5kh6SRmFPrXF1aSB0Kmsb8Qnj3C5VAsJg3xzq7yB4Hlqu9fI4PSmrn5suQtD7vrK26sBadPkhDQbPLvZpx-TDTX4GHjRG-bcXEEco2se72d9Mexc0BRLxPu9jZUJxthnAJhIBwcmnVCnBOPOrlL-_1XuajhJi1RWtNZFTUTjc01Ks1A" group-title="TVRI",TVRI Sulsel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
 
-#EXTINF:-1 tvg-id="611" tvg-name="TVRI Sulteng" tvg-logo="https://astatv.karaa.web.id/api/lg?t=o3yg5ZaBm72ueZdGLcuNXFP8r-3QqTvwh5Cr-hjOl6QBO7yjoyLiHItNtTAsDoqJbx-xcGWaEtO9Tcvl9INUP-YZ98xK6e2u9P2VWQapgFm0h4TMBmt8BboYi56j1EpmYN-7TyHV5s0GKg6fSc5kHM4b9deaOLH5I72RLIAhdx34OgiP0hiPAXUsYosAq7z0JTrPMS2UX1rQruiQJQgT7s72HrDNG-rWjVOft600B6I" group-title="TVRI",TVRI Sulteng
+#EXTINF:-1 tvg-id="611" tvg-name="TVRI Sulteng" tvg-logo="https://astatv.karaa.web.id/api/lg?t=3FQ9p_SZuJrxMFWPDWSyFOGVvB7-UKaOV-ZsNfexkJcQswvAAZRVHEB9nb_VBUBj_-gJ2YnfVEcxRrX7IhADe-kNQnN-N37q6OEvXfia3VxtxJO0cMqN_sCUTr3YG_RBI2TrOSI01CHSFBAUAtCHwL4xMxoJhdQb5lS9BovcQUxYNlGxFFxEiyT1i326wKrulBdruV7GmGgN0--3BnL-hdO0iu9phXC6h_ORRr7jLwU" group-title="TVRI",TVRI Sulteng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8
 
-#EXTINF:-1 tvg-id="612" tvg-name="TVRI Sultra" tvg-logo="https://astatv.karaa.web.id/api/lg?t=q5_hjneIoc5xvEI3pD5IuOS8P52C49lJgy79rp18yr04wxPsOQ61536wrGtrMMy5vZEtB4Ca8toq8gvMzc83vP8AUNljmwle3xV_Yb0XbsG4g5w3ZjpLuJSuG4a2DqZ2Rue5Tn3BAP5nIHuYuJL2cRzPWnUl12u1IrtTIOyjXgaIs9W32UWu_nchyEb5LiIjX7Dg-X54FgSCEm66De16nci-a1tWsudnNOhxr_eDqCs" group-title="TVRI",TVRI Sultra
+#EXTINF:-1 tvg-id="612" tvg-name="TVRI Sultra" tvg-logo="https://astatv.karaa.web.id/api/lg?t=lo0TXBkPMaRxz4xJYrbMZ9s8nP5US1Ldq4CUTndz5Ub3kPWqzxbbhFPCoV-UDdAXySiNv6ilSXC_9AlSdmR9YCSkDtaCqV9XqhlFbQdqLAc8cDt5P8aqIUsZ5NHEX_0c-aR66K5emBztHkFgc-oTWm04ALTujZnrqY_at3qNkfi5PzmtJmcCLnHen5ZJt-FpCd-dWpDBPyMQTczooeRHgX9D1iKvAA6JP_mrCH7QLGk" group-title="TVRI",TVRI Sultra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8
 
-#EXTINF:-1 tvg-id="613" tvg-name="TVRI Sulut" tvg-logo="https://astatv.karaa.web.id/api/lg?t=AQEeLNhcy968XsWG_oU-iFxwGb5ltriOp2PF336oJtGMNmtmmKsbTqNNlq_GbGwtFY-LeP6QWILmtPN11lt6lZXh2G3rJV_y5t5ib47YlVBudTqTr9VlmhEFLEH_aoJOsD1ydKnazlR7ERc2DAapSgQS7_cScrIqfueXAbXCk4fgejrfhjcwdBx6dIeEXswC1v0QwM0g-rkQ-l-0yRRyRdOzXYWVG_TAxufI_6KgctI" group-title="TVRI",TVRI Sulut
+#EXTINF:-1 tvg-id="613" tvg-name="TVRI Sulut" tvg-logo="https://astatv.karaa.web.id/api/lg?t=M5QgXfseKQAyv8cNADyNIwwHYe65y5Gu-79hP41qiiPdssJWKXLYtA1R9OvURbXuZTksfpum_h6957kTZEQB16qtAqiy125tt2Js0_4c7ocWz0WF3epW8U-DboElqg5fFMr9mlfejxkwQ4PGqlurYHbgM9RyIZg1ZfcYMc4TyABcfpvWNT7KovSjrTMsbIQAtIX9trsdfxSGI_D341azes5WFdSJNzKZnwELawDbZP0" group-title="TVRI",TVRI Sulut
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
 
-#EXTINF:-1 tvg-id="614" tvg-name="TVRI Sumbar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=CsKmRy1joDhBR1ZzXi5LPmYbo5TlAWNU1lEP45R8vjZMQxUbeWP6oBapI1muSpGUp48l22qoWiiSML4BbtqPbHmKOdIAxXeoB8JwPCFkDJUIeZKNH1XPF_Z_026XA1AdY5cFSRARY6Su7EW2SN7rK7nZxjbkcDl8H1G-aI79SVkwp6_e5Wofb9pJnnWI7mTLEhXKTRUzWJ0Ukh7VPXN4DCSZwVq--UzIPqRIXRfH4Ao" group-title="TVRI",TVRI Sumbar
+#EXTINF:-1 tvg-id="614" tvg-name="TVRI Sumbar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=y2ZWwueEvUOohhXIOYrttFvamRFFPMuwizeSD-UUQi0sf9F6HHGMow3QE1HCAcl2-rr00MVWtHwIvaydaz1T1WtEkPiTRu8--9PAImD6KFPywpZAN9TLSVVevCOBj9xpbj5liYdEUXwH2My19JP8Dh21me2_l9hz2sh0aiB92GVh2Vjd9LRfwLOSXwHrXI5maM6jY5wGfJcujLNqnjEW3JpFl07qEv0XKPvcJQCGL48" group-title="TVRI",TVRI Sumbar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
 
-#EXTINF:-1 tvg-id="615" tvg-name="TVRI Sumsel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=8Vf5sy1BsbyjZhNxKE39mOFqd8ta76bUjxIWaaZgw2p338miz2xBL27b7_8J3GclD0o4NAlbG4djeJSBt4F1Yf5TkiG8Av3CV3rE7h54cZ3kIq1zqLt4cLdhmg9ZhUtoEBQta-cJ3gjI4E2Ul5zdv0ZPED50R60i98X751ub-LprEjposzglJ7dLDSYS-5KVcubAINcYhP6yjRo0iIOotnEWZSPaVRyy7UFMssAmOTY" group-title="TVRI",TVRI Sumsel
+#EXTINF:-1 tvg-id="615" tvg-name="TVRI Sumsel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=rEyYfwVOCCUAge9vBulV7duQb1j-VgfiVJTZ49vX7xzet9VzWIkn8NpxsR4m4UMJQEc67RwyW0NsgQeM0gt8Gm1fEJeXVu1ChILjYCUld7yElMRRtO8BKG3p53Ive9cALGiDT4ARDoIAxx8m4mdw3cjfMFoJ-XEnrlU3BZfDytLLJTUMyXjBKschdJZ_0LgevbKvPFiZ0DKw4wuqtPEAsMc9aRWKmpWXmzwoYgVsUo4" group-title="TVRI",TVRI Sumsel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8
 
-#EXTINF:-1 tvg-id="616" tvg-name="TVRI Sumut" tvg-logo="https://astatv.karaa.web.id/api/lg?t=ks8FdoDI_XHHCZeuqVRbgDrs1b6lM_aMtRip-iZtUmFS9BVkT051b_AZ7xVj5f_I3nhdbdJTtS7E_iZf0-VtkV-J0fVhLjm-pQI_5USyFQh1Na9AviKqV8XQtp5-wLzmwYjj_tmoO89S2Scwzfx4qh5FJxhx5f5wysyGXx4DC5Y3jdJYJSJlw8UYmZe8yDcTRjxreEMo3yeC21lkY1ZgfWnyMXUuerc0UzLbVU2m-5M" group-title="TVRI",TVRI Sumut
+#EXTINF:-1 tvg-id="616" tvg-name="TVRI Sumut" tvg-logo="https://astatv.karaa.web.id/api/lg?t=izSOQ9hYb8kp_lluJIqgvV3LH8hM3uhWDTJHQur7URIvE_l3oGnqJPSFRfaXci04pq4xjDzCCgm0UhS_GOEGr-rvz5PlqiebbHIxX89jFXKA1MvWwTMx2LteCkPKNZbyzvkt_8NvFMgtrEdbL0MpyfG-5kcISOC0BWwWTVc_pUahgCQmfGfNJEwg6GDq6Yvtl1amm6b2JpM9pGHOZBwUGboZX88b_D-YyINg8WMSSFw" group-title="TVRI",TVRI Sumut
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
 
