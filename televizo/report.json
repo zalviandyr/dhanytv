@@ -230,9 +230,9 @@
       "alasan": "KODIPROP ber-DRM (ClearKey)"
     },
     {
-      "nama": "Sangaji TV (720p) [Not 24/7]",
+      "nama": "Riau TV (1080p) [Not 24/7]",
       "group": "Local Channels",
-      "tvg_id": "auto.sangaji.tv.720p.not.24.7",
+      "tvg_id": "RiauTV.id@SD",
       "url": "https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/index.mpd",
       "alasan": "KODIPROP ber-DRM (ClearKey)"
     },
@@ -475,9 +475,9 @@
       "alasan": "KODIPROP ber-DRM (ClearKey)"
     },
     {
-      "nama": "Afontovo",
+      "nama": "A1 (576p)",
       "group": "Russia",
-      "tvg_id": "Afontovo.ru@SD",
+      "tvg_id": "A1.ru@SD",
       "url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/gvy1a4vy7l/out/v1/f2b9732c6f04452492e03f1f849093e7/cenc-sd.mpd",
       "alasan": "KODIPROP ber-DRM (ClearKey)"
     }
